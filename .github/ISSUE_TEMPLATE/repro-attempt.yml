@@ -1,0 +1,45 @@
+name: Reproduction attempt
+description: Report an attempt to reproduce a VESO finding.
+title: "[repro] "
+labels: ["repro-attempt"]
+body:
+  - type: input
+    id: finding
+    attributes:
+      label: Finding
+      description: Link to the finding page or directory.
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware and software
+      description: GPU, backend, driver, Vulkan or ROCm version, and engine commit.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: Paste the exact command line and settings.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Result
+      description: Give the observed output, timings, errors, and raw log links.
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Outcome
+      options:
+        - Reproduced
+        - Reproduced with a difference
+        - Did not reproduce
+        - Blocked
+    validations:
+      required: true
