@@ -1,6 +1,6 @@
-# VESO Labs
+# VESO(V320) inference
 
-VESO develops local inference, ternary model support, and measurement work for AMD Radeon hardware.
+VESO(V320) inference develops local inference, ternary model support, and measurement work for AMD Radeon hardware.
 
 ## Repositories
 
