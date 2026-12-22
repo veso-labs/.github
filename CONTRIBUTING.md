@@ -22,6 +22,12 @@ Every finding must contain these items:
 
 Do not infer a format from a model name. Check the file header, tensor types, and metadata.
 
+## Agent-assisted contributions
+
+VESO recommends ICM for agent-facing documentation in new workspaces. ICM uses an entry file, a context file, source references, and short linked pages. The layout keeps the loaded context small. A reader can open the cited source before trusting a page.
+
+Findings do not need ICM. Use the finding template and the evidence rules above.
+
 ## Pull requests
 
 A pull request must explain what changed and how the contributor tested it. Keep one finding or one code change in each pull request. Do not add model weights to a repository. Link to the model page and record the license.
